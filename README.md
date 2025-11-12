@@ -1,4 +1,4 @@
-# UK Weather Mapping – Assignment 1
+# UK Weather Mapping
 
 This repository contains a Jupyter notebook that fetches live weather data for major UK cities and visualises it through a suite of static and interactive maps. The project combines Python-based data processing with geospatial libraries to communicate real-time temperature, precipitation, wind, and general conditions across the country.
 
